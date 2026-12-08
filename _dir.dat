@@ -5,31 +5,31 @@
 # root:/anthrop/class-md/computer_and_anthropology
 #end
 
-index:目次:::P
-README:いかにしてこの本が生まれたか:::P
-intro:序:::P
-chromebook:クロームブック (Chromebook) をつかってみる:::V
-download:ダウンロード:::V
-draft:「覗き見の美徳」ドラフト::markdown のひな形:V
-editor:エディタ::Windows や iOS でのエディタ:P
-git:git の使い方:::P
-git-local:ローカルでの git の使い方:::P
-git-log: git のログ:::P
-github:github って何？:::P
-github-alone:ひとりで github:::P
-github-fork:github をフォークする::だれかの github をつかう仕方:P
-github-owner:github のオーナーとなる:::P
-github-member:だれかの github のメンバーとなる:::P
-graphviz:Graphviz のつかいかた:マウスをつかわずグラフを描く (1)::P
-mermaid:Mermaid のつかいかた:マウスをつかわずグラフを描く (2)::V
-keyboard:キーワード賛歌:::P
-markdown:Markdownで文章を書く:::P
-markdown-alt::::P
-markdown-code::::P
-my_cv:わたしの履歴書:::V
-pandoc:pandoc の使い方:::V
-shell:shell 万歳:::P
-toriaezu::::P
+index:目次::::P
+README:いかにしてこの本が生まれたか::::P
+intro:序::::P
+chromebook:クロームブック (Chromebook) をつかってみる::::V
+download:ダウンロード::::V
+draft:「覗き見の美徳」ドラフト::markdown のひな形::V
+editor:エディタ::Windows や iOS でのエディタ::P
+git:git の使い方::::P
+git-local:ローカルでの git の使い方::::P
+git-log: git のログ::::P
+github:github って何？::::P
+github-alone:ひとりで github::::P
+github-fork:github をフォークする::だれかの github をつかう仕方::P
+github-owner:github のオーナーとなる::::P
+github-member:だれかの github のメンバーとなる::::P
+graphviz:Graphviz のつかいかた:マウスをつかわずグラフを描く (1):::P
+mermaid:Mermaid のつかいかた:マウスをつかわずグラフを描く (2):::V
+keyboard:キーワード賛歌::::P
+markdown:Markdownで文章を書く::::P
+markdown-alt:::::P
+markdown-code:::::P
+my_cv:わたしの履歴書::::V
+pandoc:pandoc の使い方::::V
+shell:shell 万歳::::P
+toriaezu:::::P
 # writing_papers:わたしの論文の書き方::markdown およびその他のプログラムをつかう
 markdown-ex:わたしの論文の書き方:私的拡張 Markdown:\
-  わたしの論文、発表、授業用の markdown 拡張について:P
+  わたしの論文、発表、授業用の markdown 拡張について::P
